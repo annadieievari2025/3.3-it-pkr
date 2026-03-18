@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041F\u041A\u0420\\6 \u0442\u0436\\3.3-it\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CB8B74-4565-4786-86CF-BCA2DA6C588E}|3.3-it.vcxproj|C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041F\u041A\u0420\\6 \u0442\u0436\\3.3-it\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E0CB8B74-4565-4786-86CF-BCA2DA6C588E}|3.3-it.vcxproj|solutionrelative:Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E492DD5-134C-9483-A1EE-C9DABA804943}|..\\UnitTest1\\UnitTest1.vcxproj|C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041F\u041A\u0420\\6 \u0442\u0436\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041F\u041A\u0420\\6 \u0442\u0436\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041F\u041A\u0420\\6 \u0442\u0436\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "..\\UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-18T15:35:47.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041F\u041A\u0420\\6 \u0442\u0436\\3.3-it\\Source.cpp",
+              "RelativeDocumentMoniker": "Source.cpp",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u043D\u0430\\OneDrive\\Desktop\\LABS\\\u041F\u041A\u0420\\6 \u0442\u0436\\3.3-it\\Source.cpp",
+              "RelativeToolTip": "Source.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAD0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-18T15:15:07.813Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
